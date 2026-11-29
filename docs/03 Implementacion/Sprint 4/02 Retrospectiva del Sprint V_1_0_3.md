@@ -4,7 +4,7 @@
 
 **Nombre del Proyecto:** EcoLogística Lima – DistriRápido S.A.C.
 **Líder del Proyecto:** Josue Gonzales Silupu
-**Versión:** V_1_0_2
+**Versión:** V_1_0_3
 
 ## ¿Qué aprendimos?
 
@@ -53,6 +53,14 @@ Unir despliegue, validación HTTP y revisión de logs antes de cerrar una activi
 - El workflow de despliegue de GitHub Actions no dispone de `VERCEL_TOKEN` (run 44202217070); la publicación de producción comprobada se realizó desde Vercel.
 - No se recogieron respuestas SUS. Los 60 sondeos de disponibilidad y la demo autenticada también siguen pendientes.
 
+### Seguimiento al 2026-11-29
+
+- Backend: 172 pruebas aprobadas con Python 3.12.10.
+- Frontend: 89 pruebas aprobadas; cobertura de líneas 97.50%; build aprobado con Vite 8.3.7.
+- Playwright local: tres repeticiones por navegador de los flujos públicos; 18 aprobadas y 9 omitidas, sin fallos. Las omitidas requieren secretos E2E; falta evidencia del flujo autenticado.
+- `npm ci` notificó dos vulnerabilidades de severidad alta en dependencias. La revisión de impacto y la decisión de actualización siguen pendientes.
+- No se actualizaron las mediciones remotas de API, rendimiento o disponibilidad ni se recogieron respuestas SUS; sus resultados anteriores no deben presentarse como mediciones del 2026-11-29.
+
 ## Historial de versiones
 
 | Versión | Fecha | Cambio |
@@ -60,3 +68,4 @@ Unir despliegue, validación HTTP y revisión de logs antes de cerrar una activi
 | 1.0.0 | 2026-11-17 | Retrospectiva del Sprint 4 con acciones responsables y métricas verificables. |
 | 1.0.1 | 2026-11-17 | Se agregan resultados verificados de pruebas, API y CI/CD, manteniendo explícitamente las acciones pendientes. |
 | 1.0.2 | 2026-11-17 | Se añaden resultados FCP/LCP y se actualiza el diagnóstico de los workflows Playwright y despliegue. |
+| 1.0.3 | 2026-11-29 | Se agrega seguimiento verificable de las pruebas locales y de los pendientes de Playwright, seguridad de dependencias, mediciones y SUS. |

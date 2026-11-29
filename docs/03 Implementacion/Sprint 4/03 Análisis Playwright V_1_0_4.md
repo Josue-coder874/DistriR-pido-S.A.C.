@@ -3,8 +3,8 @@
 # Análisis Playwright
 
 **Proyecto:** EcoLogística Lima – DistriRápido S.A.C.
-**Versión:** V_1_0_3
-**Fecha del informe:** 2026-11-17
+**Versión:** V_1_0_4
+**Fecha del informe:** 2026-11-29
 
 ## Alcance y arquitectura
 
@@ -14,7 +14,7 @@ El workflow `.github/workflows/tests.yml` instala los tres navegadores, ejecuta 
 
 ## Configuración del entorno
 
-- Sistema: GitHub Actions Ubuntu latest.
+- Sistema de ejecución registrada: Windows local para la repetición del 2026-11-29; el workflow de CI de Playwright sigue configurado en Ubuntu 24.04.
 - Navegadores: Chromium, Firefox y WebKit, con versiones fijadas por la versión instalada de `@playwright/test`.
 - Viewport base: Desktop Chrome/Firefox/Safari configurados por Playwright.
 - Variable `PLAYWRIGHT_BASE_URL`: URL HTTPS del frontend desplegado.
@@ -38,7 +38,21 @@ Ejecución reproducible exigida: usar el mismo commit y datos reinicializados, e
 
 `casos aprobados al primer intento / casos ejecutados × 100`
 
-Estado al 2026-11-17: la ejecución GitHub Actions 44202334520 instaló Chromium, Firefox y WebKit en `ubuntu-24.04`, pero falló al arrancar porque `@playwright/test` no estaba declarado como dependencia local (`ERR_MODULE_NOT_FOUND`). Se corrigió el manifiesto/lockfile agregando `@playwright/test` 1.55.0 y el comando ahora invoca el binario local. Está pendiente ejecutar de nuevo el workflow con esa corrección. La prueba positiva de login requiere además los secretos `E2E_EMAIL` y `E2E_PASSWORD`.
+Estado anterior al 2026-11-17: la ejecución GitHub Actions 44202334520 instaló los navegadores, pero falló al arrancar porque `@playwright/test` no estaba declarado como dependencia local (`ERR_MODULE_NOT_FOUND`). La dependencia 1.55.0 quedó fijada en el manifiesto/lockfile.
+
+### Ejecución local repetida el 2026-11-29
+
+Desde `src/frontend`, con Node.js 24.6.0, `npm ci` y los navegadores Chromium, Firefox y WebKit instalados, se ejecutó `npm run test:e2e -- --repeat-each=3` contra el build local servido por Playwright:
+
+| Navegador | Login visible (3 repeticiones) | Rechazo de credenciales inválidas (3 repeticiones) | Login válido y navegación (3 repeticiones) |
+|---|---|---|---|
+| Chromium | 3/3 aprobadas | 3/3 aprobadas | 3 omitidas: faltan `E2E_EMAIL` y `E2E_PASSWORD` |
+| Firefox | 3/3 aprobadas | 3/3 aprobadas | 3 omitidas: faltan `E2E_EMAIL` y `E2E_PASSWORD` |
+| WebKit | 3/3 aprobadas | 3/3 aprobadas | 3 omitidas: faltan `E2E_EMAIL` y `E2E_PASSWORD` |
+
+**Resultado total:** 18 aprobadas, 9 omitidas, 0 fallidas. Se cumplieron tres repeticiones por navegador para los dos flujos públicos disponibles. El flujo autenticado sigue sin evidencia. El reporte HTML se generó en `src/frontend/playwright-report/` y los datos de prueba en `src/frontend/test-results/`; son carpetas ignoradas por Git, por lo que no forman parte del repositorio.
+
+La misma instalación fija (`npm ci`) expuso dos vulnerabilidades de severidad alta en el árbol de dependencias. Se requiere inspeccionar `npm audit` y decidir actualizaciones compatibles antes de declarar cerrado ese punto; no se ejecutó `npm audit fix`.
 
 Las pruebas unitarias/integración del backend local pasaron 172/172 con Python 3.12; las pruebas unitarias frontend pasaron 89/89 y `npm run build` finalizó correctamente. Vitest se configuró para descubrir solamente `src/**/*.test.{js,jsx}`, evitando importar las pruebas Playwright como pruebas unitarias.
 
@@ -100,7 +114,7 @@ Se hicieron 20 cargas consecutivas de `https://distrir-pido-frontend.vercel.app/
 
 La muestra de login queda bajo el umbral p75 de LCP, pero no se generaliza a módulos autenticados ni sustituye una ejecución con viewport, región y calentamientos controlados.
 
-Estado al 2026-11-17: existen las muestras API preliminares descritas arriba y una muestra FCP/LCP de login. Los percentiles observados de API no cumplen el objetivo de laboratorio p95 < 500 ms; falta repetir el protocolo completo desde runner externo, medir páginas autenticadas y optimizador.
+Estado de las mediciones al 2026-11-29: las cifras cuantitativas anteriores corresponden al 2026-11-17 y no se volvieron a medir en esta actualización. Los percentiles observados de API no cumplen el objetivo de laboratorio p95 < 500 ms; falta repetir el protocolo desde runner externo, medir páginas autenticadas y el optimizador.
 
 ## Disponibilidad y resiliencia
 
@@ -158,3 +172,4 @@ Los artefactos no deben incluir usuarios, contraseñas, tokens ni URIs privadas.
 | 1.0.1 | 2026-11-17 | Se documentan resultados de humo observados en Vercel, separándolos de las pruebas E2E, métricas y sondeos todavía pendientes. |
 | 1.0.2 | 2026-11-17 | Se registran resultados de CI, pruebas unitarias y medición preliminar de API; se documentan bloqueos de Playwright/despliegue y se actualiza el runner a Ubuntu 24.04. |
 | 1.0.3 | 2026-11-17 | Se documentan 20 muestras de FCP/LCP de login y el fallo de importación E2E corregido al declarar Playwright como dependencia local. |
+| 1.0.4 | 2026-11-29 | Se documenta la ejecución local de E2E en tres navegadores con dependencias fijadas, separando aprobaciones y omisiones, y se actualizan las limitaciones de las mediciones. |

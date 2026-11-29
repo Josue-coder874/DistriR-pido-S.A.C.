@@ -4,7 +4,7 @@ Plataforma web de optimización de rutas de distribución para **DistriRápido S
 
 **Líder del Proyecto:** Josue Gonzales Silipu  
 **Asignatura:** Taller de Proyectos 2 · Ingeniería de Sistemas e Informática  
-**Estado actual:** Sprint cerrado en Jira · Actividades `LD-9` a `LD-26` en **Listo**, asignadas a Josue Gonzales Silipu, vencimiento 2026-10-09.
+**Último estado documentado (2026-11-17):** la revisión del Sprint 4 verifica el despliegue y pruebas unitarias, pero registra pendientes de E2E, demo autenticada, mediciones completas, disponibilidad y SUS. El documento del Sprint 2 consignó las actividades `LD-9` a `LD-26` en **Listo**, asignadas a Josue Gonzales Silipu y con vencimiento 2026-10-09; ese dato es una captura histórica de Jira, no una verificación del estado actual.
 
 ## Equipo
 
@@ -61,10 +61,22 @@ Cada documento incluye un enlace de retorno a este README.
 
 | Documento | Enlace |
 |---|---|
-| 01. Revisión del Sprint | [V_1_0_3](docs/03%20Implementacion/Sprint%204/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_0_3.md) |
-| 02. Retrospectiva del Sprint | [V_1_0_2](docs/03%20Implementacion/Sprint%204/02%20Retrospectiva%20del%20Sprint%20V_1_0_2.md) |
-| 03. Análisis Playwright | [V_1_0_3](docs/03%20Implementacion/Sprint%204/03%20An%C3%A1lisis%20Playwright%20V_1_0_3.md) |
+| 01. Revisión del Sprint | [V_1_0_4](docs/03%20Implementacion/Sprint%204/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_0_4.md) |
+| 02. Retrospectiva del Sprint | [V_1_0_3](docs/03%20Implementacion/Sprint%204/02%20Retrospectiva%20del%20Sprint%20V_1_0_3.md) |
+| 03. Análisis Playwright | [V_1_0_4](docs/03%20Implementacion/Sprint%204/03%20An%C3%A1lisis%20Playwright%20V_1_0_4.md) |
 | 04. Usabilidad SUS | [V_1_0_0](docs/03%20Implementacion/Sprint%204/04%20Usabilidad%20V_1_0_0.md) |
+
+### Documentos de cierre del proyecto
+
+| Documento | Enlace |
+|---|---|
+| 01. Reporte de Estado | [V_1_1_0](docs/04%20Cierre/01%20Reporte%20de%20Estado%20V_1_1_0.md) |
+| 02. Reporte de Variación | [V_1_1_0](docs/04%20Cierre/02%20Reporte%20de%20Variaci%C3%B3n%20V_1_1_0.md) |
+| 03. Análisis de Valor Ganado (EVM) | [V_1_0_0](docs/04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md) |
+| 04. Tableros de Control Híbridos | [V_1_1_0](docs/04%20Cierre/04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_1_0.md) |
+| 05. Radiadores de Información | [V_1_1_0](docs/04%20Cierre/05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_1_0.md) |
+| 06. Reporte Final del Proyecto | [V_1_1_0](docs/04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_1_0.md) |
+| 07. Reporte Final de Lecciones Aprendidas | [V_1_1_0](docs/04%20Cierre/07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_1_0.md) |
 
 #### Estado de CI/CD
 
@@ -126,6 +138,15 @@ La documentación sigue [Versionado Semántico](https://semver.org/lang/es/): ca
 
 | Fecha | Documento | Versión | Cambio |
 | --- | --- | --- | --- |
+| 2026-11-29 | Reportes de cierre (01, 02, 04, 05, 06 y 07) | 1.1.0 | Se agrega evidencia de solo lectura de Jira LD, se distingue vencimiento de fecha real de cierre y se registra la remediación de la alerta de Playwright. |
+| 2026-11-29 | Jira LD-9 a LD-19 | — | Se completan las estimaciones Story Point de US-001 a US-011 desde la planificación (53 SP en total); no se cambian estados, fechas ni sprints. |
+| 2026-11-29 | Dependencias frontend | — | Se actualiza Playwright a 1.55.1; `npm audit` reporta 0 vulnerabilidades y las 89 pruebas frontend pasan. |
+| 2026-11-29 | Documentos de cierre del proyecto (01 a 07) | 1.0.0 | Se incorporan estado, variación, EVM, tableros híbridos, radiadores, reporte final y lecciones aprendidas con evidencia disponible y pendientes explícitos. |
+| 2026-11-29 | Revisión del Sprint 4 | 1.0.4 | Se agregan resultados locales de pruebas backend/frontend, cobertura, build y Playwright; quedan explícitos los flujos autenticados y mediciones pendientes. |
+| 2026-11-29 | Análisis Playwright | 1.0.4 | Se documenta el E2E local en tres navegadores con 6 aprobadas y 3 omitidas por secretos ausentes. |
+| 2026-11-29 | Retrospectiva del Sprint 4 | 1.0.3 | Se actualiza el seguimiento de pruebas técnicas y se mantienen como pendientes SUS y mediciones remotas. |
+| 2026-11-29 | Acta de Constitución | 1.1.0 | Se distingue el techo ROM de S/ 500,000 de la estimación de planificación y se documenta el estado verificable de los hitos. |
+| 2026-11-29 | Presupuesto del Proyecto | 1.1.0 | Se diferencia la estimación de planificación del costo real y se aclaran los supuestos de infraestructura y calendario pendientes de conciliación. |
 | 2026-11-10 | Diseño e Ingeniería de Base de Datos | 1.2.0 | Se documenta demanda por pedido y salida de rutas con asignación por capacidad. |
 | 2026-11-10 | Asignación multi-vehículo y capacidad | 1.0.0 | Se documenta asignación por capacidad, pedidos no asignados y medición sintética para 150 pedidos/15 vehículos; pico y placa queda explícitamente pendiente. |
 | 2026-11-10 | Informe de reducción del impacto ambiental | 1.1.0 | Se agrega línea base móvil Lighthouse, aserciones de rúbrica, artefactos de CI y resultado de la carga diferida inicial. |

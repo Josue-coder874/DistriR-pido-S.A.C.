@@ -47,6 +47,7 @@ describe('Inicio de sesión (RF-001)', () => {
     expect(screen.getByText('Planificador de rutas')).toBeTruthy();
     expect(screen.getByText('Administrador')).toBeTruthy();
     expect(loadSession()).toEqual({ token: 'token-1', user: apiUsers.ADMINISTRADOR });
+    await screen.findByText('API conectada');
     const [[, options]] = callsTo(fetchMock, 'POST', /\/auth\/login$/);
     expect(JSON.parse(options.body)).toEqual({ email: 'admin@distrirapido.pe', password: TEST_PASSWORD });
     // Las peticiones posteriores llevan el token.

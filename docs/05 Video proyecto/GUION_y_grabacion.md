@@ -70,3 +70,4 @@
 - [ ] Audio e imagen legibles.
 - [ ] Flujos reales ejecutados en la aplicación, sin simulaciones ni capturas estáticas encadenadas.
 - [ ] Sin credenciales ni información sensible en pantalla.
+

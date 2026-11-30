@@ -4,7 +4,7 @@ Plataforma web de optimización de rutas de distribución para **DistriRápido S
 
 **Líder del Proyecto:** Josue Gonzales Silipu  
 **Asignatura:** Taller de Proyectos 2 · Ingeniería de Sistemas e Informática  
-**Último estado documentado (2026-11-29):** el cierre se actualizó con la API autenticada de Jira Cloud (proyecto `LD`, board 34): 18 issues en **Listo** con 53 Story Points, transición real el 2026-11-08 y cero adjuntos. El EV resultante es real, pero BAC y AC siguen siendo proxy; la aceptación formal, los costos reales, las mediciones remotas, la disponibilidad y la SUS siguen pendientes. El extracto saneado está en [`jira_snapshot.json`](docs/04%20Cierre/recursos/jira_snapshot.json).
+**Último estado documentado (2026-11-30):** el cierre se actualizó con la API autenticada de Jira Cloud (proyecto `LD`, board 34): 18 issues en **Listo** con 53 Story Points, transición real el 2026-11-08 y cero adjuntos. El EV resultante es real, pero BAC y AC siguen siendo proxy; la aceptación formal, los costos reales, las mediciones remotas, la disponibilidad y la SUS siguen pendientes. El extracto saneado está en [`jira_snapshot.json`](docs/04%20Cierre/recursos/jira_snapshot.json). El backend y el frontend desplegados fueron verificados el 2026-11-30; el video MP4 de demostración sigue pendiente de grabación real.
 
 ## Equipo
 
@@ -95,6 +95,21 @@ Los gráficos y el extracto real de Jira de los informes 03, 04 y 05 se encuentr
 [![Automated Tests](https://github.com/Josue-coder874/DistriR-pido-S.A.C./actions/workflows/tests.yml/badge.svg)](https://github.com/Josue-coder874/DistriR-pido-S.A.C./actions/workflows/tests.yml)
 [![Deploy Production](https://github.com/Josue-coder874/DistriR-pido-S.A.C./actions/workflows/deploy-production.yml/badge.svg)](https://github.com/Josue-coder874/DistriR-pido-S.A.C./actions/workflows/deploy-production.yml)
 
+### Despliegue verificado
+
+| Recurso | URL / estado |
+|---|---|
+| Frontend | [https://distrir-pido-frontend.vercel.app/](https://distrir-pido-frontend.vercel.app/) |
+| Backend | [https://distrir-pido-backend.vercel.app/](https://distrir-pido-backend.vercel.app/) |
+| Health check | `GET /` responde `200` con `{"message":"EcoLogística Lima API","status":"ok","version":"0.1.0"}`. |
+| Base de datos | PostgreSQL en Supabase; esquema `0001_initial_schema` aplicado y datos de prueba sembrados: 6 pedidos, 2 vehículos y 3 usuarios. |
+
+El 2026-11-30 se corrigió el error `cannot import name 'vc_handler'` del runtime Python de Vercel desactivando Fluid Compute en [`src/backend/vercel.json`](src/backend/vercel.json). También se fijaron `ENVIRONMENT=production`, `FRONTEND_URL` y `CORS_ALLOWED_ORIGINS`; la respuesta del backend incluye `Access-Control-Allow-Origin: https://distrir-pido-frontend.vercel.app`.
+
+Usuarios de demostración (contraseña compartida `Demo12345!`): `admin@distrirapido.pe` (`ADMINISTRADOR`), `despacho@distrirapido.pe` (`DESPACHADOR`) y `conductor@distrirapido.pe` (`CONDUCTOR`). Se verificó el inicio de sesión del administrador contra la API desplegada y la consulta de 6 pedidos y 2 vehículos. La contraseña del rol de aplicación de Supabase no se publica; está configurada únicamente en la variable `DATABASE_URL` de Vercel.
+
+> Nota: el despliegue activo se publica mediante la integración Git de Vercel. El badge de `Deploy Production` corresponde al workflow de GitHub Actions, cuyo paso `amondnet/vercel-action@v25` viene fallando; ese resultado no afecta la disponibilidad verificada de los enlaces anteriores.
+
 ### Entregables del Sprint 3
 
 | Documento | Enlace |
@@ -149,6 +164,7 @@ La documentación sigue [Versionado Semántico](https://semver.org/lang/es/): ca
 
 | Fecha | Documento | Versión | Cambio |
 | --- | --- | --- | --- |
+| 2026-11-30 | README | 1.1.0 | Se documentan las URLs reales de frontend y backend, la corrección del runtime Python en Vercel, la verificación de login y datos sembrados, y el estado pendiente del video MP4. |
 | 2026-11-29 | Reportes de cierre (01 a 07) | 1.3.0 | Se conecta con Jira Cloud LD (board 34) y se sustituye el corte documental por datos reales: 18 issues «Listo», 53 SP, transición única el 2026-11-08, vencimientos actuales y cero adjuntos. Se recalculan radiadores y EVM con ese avance. |
 | 2026-11-29 | Evidencia Jira | 1.0.0 | Se publican `jira_snapshot.json` y `jira_snapshot.csv` con el extracto saneado de la API REST v3 (sin correos ni account IDs). |
 | 2026-11-29 | Artefactos Jira | 1.1.0 | Se sustituyen los placeholders por cinco capturas reales de la interfaz y se documenta que el proyecto no tiene versión `v1.0.0-MVP` creada. |

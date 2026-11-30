@@ -1,0 +1,455 @@
+{
+  "fuente": "Jira Cloud REST API v3 (proyecto LD, board 34)",
+  "consulta": "project = LD ORDER BY key ASC",
+  "corte": "2026-11-29",
+  "criterio_done": "Estado Listo en Jira",
+  "total_issues": 24,
+  "issues_listos": 18,
+  "sp_listos": 53,
+  "issues": [
+    {
+      "clave": "LD-10",
+      "tipo": "Historia",
+      "resumen": "US-002 Control de acceso según rol (RBAC)",
+      "estado": "Listo",
+      "story_points": 5,
+      "vencimiento": "2026-10-09",
+      "creado": "2026-09-18T21:42:49.071-0500",
+      "actualizado": "2026-11-29T15:18:30.549-0500",
+      "resuelto": "2026-11-08T18:07:12.151-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:12.170-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:12.170-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-11",
+      "tipo": "Historia",
+      "resumen": "US-003 Registro de vehículos de la flota",
+      "estado": "Listo",
+      "story_points": 3,
+      "vencimiento": "2026-10-09",
+      "creado": "2026-09-18T21:42:54.558-0500",
+      "actualizado": "2026-11-29T15:18:59.838-0500",
+      "resuelto": "2026-11-08T18:07:14.011-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:14.032-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:14.032-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-12",
+      "tipo": "Historia",
+      "resumen": "US-004 Registro y verificación de licencia de conductores",
+      "estado": "Listo",
+      "story_points": 3,
+      "vencimiento": "2026-10-09",
+      "creado": "2026-09-18T21:42:59.769-0500",
+      "actualizado": "2026-11-29T15:19:28.021-0500",
+      "resuelto": "2026-11-08T18:07:15.686-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:15.706-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:15.706-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-13",
+      "tipo": "Historia",
+      "resumen": "US-005 Registro de pedidos con ventana de tiempo",
+      "estado": "Listo",
+      "story_points": 3,
+      "vencimiento": "2026-10-09",
+      "creado": "2026-09-18T21:43:05.241-0500",
+      "actualizado": "2026-11-29T15:24:27.216-0500",
+      "resuelto": "2026-11-08T18:07:17.527-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:17.543-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:17.543-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-14",
+      "tipo": "Historia",
+      "resumen": "US-006 Registro de pedidos en zonas sin nomenclatura estándar",
+      "estado": "Listo",
+      "story_points": 2,
+      "vencimiento": "2026-10-09",
+      "creado": "2026-09-18T21:43:10.691-0500",
+      "actualizado": "2026-11-29T15:25:03.581-0500",
+      "resuelto": "2026-11-08T18:07:19.068-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:19.089-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:19.089-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-15",
+      "tipo": "Historia",
+      "resumen": "US-007 Generación automática de rutas óptimas",
+      "estado": "Listo",
+      "story_points": 13,
+      "vencimiento": "2026-11-27",
+      "creado": "2026-09-18T21:43:16.523-0500",
+      "actualizado": "2026-11-29T19:58:11.369-0500",
+      "resuelto": "2026-11-08T18:07:20.790-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:20.808-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:20.808-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-16",
+      "tipo": "Historia",
+      "resumen": "US-008 Re-optimización dinámica ante incidentes",
+      "estado": "Listo",
+      "story_points": 8,
+      "vencimiento": "2026-11-13",
+      "creado": "2026-09-18T21:43:22.317-0500",
+      "actualizado": "2026-11-29T19:58:11.405-0500",
+      "resuelto": "2026-11-08T18:07:22.339-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:22.359-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:22.359-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-17",
+      "tipo": "Historia",
+      "resumen": "US-009 Visualización de ruta asignada en mapa",
+      "estado": "Listo",
+      "story_points": 5,
+      "vencimiento": "2026-10-09",
+      "creado": "2026-09-18T21:43:27.940-0500",
+      "actualizado": "2026-11-29T15:27:03.606-0500",
+      "resuelto": "2026-11-08T18:07:24.068-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:24.090-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:24.090-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-18",
+      "tipo": "Historia",
+      "resumen": "US-010 Dashboard de indicadores de sostenibilidad",
+      "estado": "Listo",
+      "story_points": 5,
+      "vencimiento": "2026-10-09",
+      "creado": "2026-09-18T21:43:33.461-0500",
+      "actualizado": "2026-11-29T15:27:46.553-0500",
+      "resuelto": "2026-11-08T18:07:25.796-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:25.812-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:25.812-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-19",
+      "tipo": "Historia",
+      "resumen": "US-011 Exportación de reportes de sostenibilidad",
+      "estado": "Listo",
+      "story_points": 3,
+      "vencimiento": "2026-10-09",
+      "creado": "2026-09-18T21:43:38.673-0500",
+      "actualizado": "2026-11-29T15:23:52.989-0500",
+      "resuelto": "2026-11-08T18:07:27.549-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:27.568-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:27.568-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-20",
+      "tipo": "Tarea",
+      "resumen": "ENB-01 Optimización de rendimiento del motor y la API",
+      "estado": "Listo",
+      "story_points": 0,
+      "vencimiento": "2026-10-09",
+      "creado": "2026-09-18T21:43:45.250-0500",
+      "actualizado": "2026-11-08T18:07:29.293-0500",
+      "resuelto": "2026-11-08T18:07:29.272-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:29.293-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:29.293-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-21",
+      "tipo": "Tarea",
+      "resumen": "ENB-02 Hardening de seguridad (OWASP, cifrado, auditoría)",
+      "estado": "Listo",
+      "story_points": 0,
+      "vencimiento": "2026-10-23",
+      "creado": "2026-09-18T21:43:50.436-0500",
+      "actualizado": "2026-11-08T18:25:35.527-0500",
+      "resuelto": "2026-11-08T18:07:30.995-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:31.016-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:31.016-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-22",
+      "tipo": "Tarea",
+      "resumen": "ENB-03 Infraestructura de alta disponibilidad (failover)",
+      "estado": "Listo",
+      "story_points": 0,
+      "vencimiento": "2026-10-09",
+      "creado": "2026-09-18T21:43:55.600-0500",
+      "actualizado": "2026-11-08T18:07:32.727-0500",
+      "resuelto": "2026-11-08T18:07:32.708-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:32.727-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:32.727-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-23",
+      "tipo": "Tarea",
+      "resumen": "ENB-04 Cumplimiento de accesibilidad WCAG 2.1 AA",
+      "estado": "Listo",
+      "story_points": 0,
+      "vencimiento": "2026-10-09",
+      "creado": "2026-09-18T21:44:01.015-0500",
+      "actualizado": "2026-11-08T18:07:34.297-0500",
+      "resuelto": "2026-11-08T18:07:34.282-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:34.297-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:34.297-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-24",
+      "tipo": "Tarea",
+      "resumen": "ENB-05 Compatibilidad multi-navegador y diseño responsivo",
+      "estado": "Listo",
+      "story_points": 0,
+      "vencimiento": "2026-10-09",
+      "creado": "2026-09-18T21:44:06.205-0500",
+      "actualizado": "2026-11-08T18:07:35.905-0500",
+      "resuelto": "2026-11-08T18:07:35.884-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:35.905-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:35.905-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-25",
+      "tipo": "Tarea",
+      "resumen": "ENB-06 Arquitectura desacoplada del motor de optimización",
+      "estado": "Listo",
+      "story_points": 0,
+      "vencimiento": "2026-10-23",
+      "creado": "2026-09-18T21:44:11.431-0500",
+      "actualizado": "2026-11-08T19:09:55.794-0500",
+      "resuelto": "2026-11-08T18:07:37.489-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:37.508-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:37.508-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-26",
+      "tipo": "Tarea",
+      "resumen": "ENB-07 Modo offline-first para la app del conductor",
+      "estado": "Listo",
+      "story_points": 0,
+      "vencimiento": "2026-10-09",
+      "creado": "2026-09-18T21:44:16.475-0500",
+      "actualizado": "2026-11-08T18:07:39.111-0500",
+      "resuelto": "2026-11-08T18:07:39.091-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:39.111-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:39.111-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-3",
+      "tipo": "Epic",
+      "resumen": "EP-01 Gestión de Identidad y Seguridad",
+      "estado": "En curso",
+      "story_points": 0,
+      "vencimiento": null,
+      "creado": "2026-09-18T21:42:15.440-0500",
+      "actualizado": "2026-09-18T21:42:15.571-0500",
+      "resuelto": null,
+      "primera_transicion_a_listo": null,
+      "transiciones": [],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-4",
+      "tipo": "Epic",
+      "resumen": "EP-02 Gestión de Flota y Conductores",
+      "estado": "En curso",
+      "story_points": 0,
+      "vencimiento": null,
+      "creado": "2026-09-18T21:42:19.905-0500",
+      "actualizado": "2026-09-18T21:42:19.952-0500",
+      "resuelto": null,
+      "primera_transicion_a_listo": null,
+      "transiciones": [],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-5",
+      "tipo": "Epic",
+      "resumen": "EP-03 Gestión de Pedidos",
+      "estado": "En curso",
+      "story_points": 0,
+      "vencimiento": null,
+      "creado": "2026-09-18T21:42:23.421-0500",
+      "actualizado": "2026-09-18T21:42:23.531-0500",
+      "resuelto": null,
+      "primera_transicion_a_listo": null,
+      "transiciones": [],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-6",
+      "tipo": "Epic",
+      "resumen": "EP-04 Motor de Optimización de Rutas",
+      "estado": "En curso",
+      "story_points": 0,
+      "vencimiento": "2026-11-26",
+      "creado": "2026-09-18T21:42:27.176-0500",
+      "actualizado": "2026-11-29T19:58:19.786-0500",
+      "resuelto": null,
+      "primera_transicion_a_listo": null,
+      "transiciones": [],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-7",
+      "tipo": "Epic",
+      "resumen": "EP-05 Experiencia del Conductor en Ruta",
+      "estado": "En curso",
+      "story_points": 0,
+      "vencimiento": null,
+      "creado": "2026-09-18T21:42:30.742-0500",
+      "actualizado": "2026-09-18T21:42:30.818-0500",
+      "resuelto": null,
+      "primera_transicion_a_listo": null,
+      "transiciones": [],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-8",
+      "tipo": "Epic",
+      "resumen": "EP-06 Dashboard y Reportes de Sostenibilidad",
+      "estado": "En curso",
+      "story_points": 0,
+      "vencimiento": null,
+      "creado": "2026-09-18T21:42:34.837-0500",
+      "actualizado": "2026-09-18T21:42:34.885-0500",
+      "resuelto": null,
+      "primera_transicion_a_listo": null,
+      "transiciones": [],
+      "adjuntos": []
+    },
+    {
+      "clave": "LD-9",
+      "tipo": "Historia",
+      "resumen": "US-001 Inicio de sesión con credenciales",
+      "estado": "Listo",
+      "story_points": 3,
+      "vencimiento": "2026-10-09",
+      "creado": "2026-09-18T21:42:42.719-0500",
+      "actualizado": "2026-11-29T15:17:36.466-0500",
+      "resuelto": "2026-11-08T18:07:10.168-0500",
+      "primera_transicion_a_listo": "2026-11-08T18:07:10.190-0500",
+      "transiciones": [
+        {
+          "fecha": "2026-11-08T18:07:10.190-0500",
+          "desde": "En curso",
+          "hacia": "Listo"
+        }
+      ],
+      "adjuntos": []
+    }
+  ]
+}

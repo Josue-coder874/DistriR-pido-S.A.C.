@@ -4,7 +4,7 @@ Plataforma web de optimización de rutas de distribución para **DistriRápido S
 
 **Líder del Proyecto:** Josue Gonzales Silipu  
 **Asignatura:** Taller de Proyectos 2 · Ingeniería de Sistemas e Informática  
-**Último estado documentado (2026-11-17):** la revisión del Sprint 4 verifica el despliegue y pruebas unitarias, pero registra pendientes de E2E, demo autenticada, mediciones completas, disponibilidad y SUS. El documento del Sprint 2 consignó las actividades `LD-9` a `LD-26` en **Listo**, asignadas a Josue Gonzales Silipu y con vencimiento 2026-10-09; ese dato es una captura histórica de Jira, no una verificación del estado actual.
+**Último estado documentado (2026-11-29):** el cierre se actualizó con la API autenticada de Jira Cloud (proyecto `LD`, board 34): 18 issues en **Listo** con 53 Story Points, transición real el 2026-11-08 y cero adjuntos. El EV resultante es real, pero BAC y AC siguen siendo proxy; la aceptación formal, los costos reales, las mediciones remotas, la disponibilidad y la SUS siguen pendientes. El extracto saneado está en [`jira_snapshot.json`](docs/04%20Cierre/recursos/jira_snapshot.json).
 
 ## Equipo
 
@@ -30,9 +30,13 @@ Plataforma web de optimización de rutas de distribución para **DistriRápido S
 ├── docs/
 │   ├── 01 Inicio/
 │   ├── 02 Planificacion/
-│   └── 03 Implementacion/
-│       ├── Sprint 1/
-│       └── Sprint 2/
+│   ├── 03 Implementacion/
+│   │   ├── Sprint 1/
+│   │   ├── Sprint 2/
+│   │   ├── Sprint 03/
+│   │   └── Sprint 4/
+│   ├── 04 Cierre/
+│   └── 05 Video proyecto/
 └── src/
     ├── backend/
     └── frontend/
@@ -45,6 +49,7 @@ Plataforma web de optimización de rutas de distribución para **DistriRápido S
 - [Carpeta 01 Inicio](docs/01%20Inicio/)
 - [Diseño e Ingeniería de Base de Datos](docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_2_0.md)
 - [Carpeta 02 Planificación](docs/02%20Planificacion/)
+- [Artefactos Jira con cinco capturas reales](docs/02%20Planificacion/02%20Artefactos%20Jira%20V_1_0_0.md)
 
 ### Entregables del Sprint 2
 
@@ -70,13 +75,19 @@ Cada documento incluye un enlace de retorno a este README.
 
 | Documento | Enlace |
 |---|---|
-| 01. Reporte de Estado | [V_1_1_0](docs/04%20Cierre/01%20Reporte%20de%20Estado%20V_1_1_0.md) |
-| 02. Reporte de Variación | [V_1_1_0](docs/04%20Cierre/02%20Reporte%20de%20Variaci%C3%B3n%20V_1_1_0.md) |
-| 03. Análisis de Valor Ganado (EVM) | [V_1_0_0](docs/04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md) |
-| 04. Tableros de Control Híbridos | [V_1_1_0](docs/04%20Cierre/04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_1_0.md) |
-| 05. Radiadores de Información | [V_1_1_0](docs/04%20Cierre/05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_1_0.md) |
-| 06. Reporte Final del Proyecto | [V_1_1_0](docs/04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_1_0.md) |
-| 07. Reporte Final de Lecciones Aprendidas | [V_1_1_0](docs/04%20Cierre/07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_1_0.md) |
+| 01. Reporte de Estado | [V_1_3_0](docs/04%20Cierre/01%20Reporte%20de%20Estado%20V_1_3_0.md) |
+| 02. Reporte de Variación | [V_1_3_0](docs/04%20Cierre/02%20Reporte%20de%20Variaci%C3%B3n%20V_1_3_0.md) |
+| 03. Análisis de Valor Ganado (EVM) | [V_1_3_0](docs/04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_3_0.md) |
+| 04. Tableros de Control Híbridos | [V_1_3_0](docs/04%20Cierre/04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_3_0.md) |
+| 05. Radiadores de Información | [V_1_3_0](docs/04%20Cierre/05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_3_0.md) |
+| 06. Reporte Final del Proyecto | [V_1_3_0](docs/04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_3_0.md) |
+| 07. Reporte Final de Lecciones Aprendidas | [V_1_3_0](docs/04%20Cierre/07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_3_0.md) |
+
+Los gráficos y el extracto real de Jira de los informes 03, 04 y 05 se encuentran en [docs/04 Cierre/recursos](docs/04%20Cierre/recursos/), incluido [jira_snapshot.json](docs/04%20Cierre/recursos/jira_snapshot.json) y [jira_snapshot.csv](docs/04%20Cierre/recursos/jira_snapshot.csv).
+
+### Evidencia audiovisual
+
+- [Guion y protocolo de grabación del video](docs/05%20Video%20proyecto/GUION_y_grabacion.md). El archivo MP4 de ~5 minutos debe grabarse desde la aplicación en ejecución y colocarse en esa misma carpeta como `EcoLogisticaLima_Demo_V_1_0_0.mp4`.
 
 #### Estado de CI/CD
 
@@ -138,6 +149,14 @@ La documentación sigue [Versionado Semántico](https://semver.org/lang/es/): ca
 
 | Fecha | Documento | Versión | Cambio |
 | --- | --- | --- | --- |
+| 2026-11-29 | Reportes de cierre (01 a 07) | 1.3.0 | Se conecta con Jira Cloud LD (board 34) y se sustituye el corte documental por datos reales: 18 issues «Listo», 53 SP, transición única el 2026-11-08, vencimientos actuales y cero adjuntos. Se recalculan radiadores y EVM con ese avance. |
+| 2026-11-29 | Evidencia Jira | 1.0.0 | Se publican `jira_snapshot.json` y `jira_snapshot.csv` con el extracto saneado de la API REST v3 (sin correos ni account IDs). |
+| 2026-11-29 | Artefactos Jira | 1.1.0 | Se sustituyen los placeholders por cinco capturas reales de la interfaz y se documenta que el proyecto no tiene versión `v1.0.0-MVP` creada. |
+| 2026-11-29 | Recursos gráficos de cierre | 1.1.0 | Se regeneran las nueve figuras con EV real de Jira: 53 SP aceptados, 42 SP pendientes y semáforo actualizado. |
+| 2026-11-29 | Reportes de cierre (01, 02, 04, 05, 06 y 07) | 1.2.0 | Se integra el modelo proxy de valor ganado, gráficos reconstruidos, semáforo con umbrales y guion del video; se conserva la advertencia de que no son costos reales. |
+| 2026-11-29 | Reporte EVM (03) | 1.2.0 | Se calculan PV, EV, AC proxy, SV, CV, SPI, CPI, porcentajes y tres escenarios EAC con supuestos trazables. |
+| 2026-11-29 | Recursos gráficos de cierre | 1.0.0 | Se generan nueve figuras reproducibles a partir de artefactos documentales. |
+| 2026-11-29 | Guion del video del proyecto | 1.0.0 | Se crea `docs/05 Video proyecto` con guion, protocolo y criterios de grabación. |
 | 2026-11-29 | Reportes de cierre (01, 02, 04, 05, 06 y 07) | 1.1.0 | Se agrega evidencia de solo lectura de Jira LD, se distingue vencimiento de fecha real de cierre y se registra la remediación de la alerta de Playwright. |
 | 2026-11-29 | Jira LD-9 a LD-19 | — | Se completan las estimaciones Story Point de US-001 a US-011 desde la planificación (53 SP en total); no se cambian estados, fechas ni sprints. |
 | 2026-11-29 | Dependencias frontend | — | Se actualiza Playwright a 1.55.1; `npm audit` reporta 0 vulnerabilidades y las 89 pruebas frontend pasan. |
